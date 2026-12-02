@@ -4,11 +4,14 @@ syntax: glob
 # editors
 .idea
 .DS_Store
+.aiforopenide
 
 # PHP
 composer.phar
 composer
-vendor
+
+# Golang
+# vendor
 
 # Logs
 *.log
@@ -18,3 +21,6 @@ vendor
 
 # Vagrant
 .vagrant
+
+# Ansible
+.ansible
