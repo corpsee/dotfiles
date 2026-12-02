@@ -1,6 +1,7 @@
 # Editors
 /.idea
 /.DS_Store
+/.aiforopenide
 
 # PHP
 /composer.phar
@@ -17,3 +18,6 @@
 
 # Vagrant
 /.vagrant
+
+# Ansible
+/.ansible
