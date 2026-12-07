@@ -118,9 +118,9 @@ alias restart_pulseaudio="killall -9 pulseaudio"
 
 function generate_ssh() {
     if [[ $# -eq 0 ]]; then
-        ssh-keygen -o -t rsa -b 4096 -C "poisoncorpsee@gmail.com" -P "";
+        ssh-keygen -o -t ed25519 -C "poisoncorpsee@gmail.com" -P "";
     else
-        ssh-keygen -o -t rsa -b 4096 -C "poisoncorpsee@gmail.com" -P "" -f "$1";
+        ssh-keygen -o -t ed25519 -C "poisoncorpsee@gmail.com" -P "" -f "$1";
     fi;
 }
 
